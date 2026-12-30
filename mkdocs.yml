@@ -1,0 +1,34 @@
+site_name: Veille géomatique AUDC 51
+site_url: https://audcchalons51.github.io/veille_audc51/
+repo_url: https://github.com/audcchalons51/veille_audc51
+theme:
+  name: material
+  language: fr
+  icon:
+    logo: material/map
+  features:
+    - navigation.tabs
+    - navigation.top
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      toggle:
+        icon: material/weather-night
+        name: Mode sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clair
+markdown_extensions:
+  - admonition
+  - tables
+  - pymdownx.superfences
+nav:
+  - Accueil: index.md
+  - Éditions:
+      - Décembre 2026: editions/2026-12.md
+  - Modèle: modele.md
