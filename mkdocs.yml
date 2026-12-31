@@ -23,6 +23,9 @@ theme:
       toggle:
         icon: material/weather-sunny
         name: Mode clair
+extra_css:
+  - css/style.css
+
 markdown_extensions:
   - admonition
   - tables
