@@ -1,0 +1,20 @@
+/* Grands titres : gras, vert, bien visibles */
+.md-typeset h2,
+.md-typeset h3 {
+  color: #1b7f3b;
+  font-weight: 700;
+}
+.md-typeset h2 {
+  border-bottom: 3px solid #1b7f3b;
+  padding-bottom: .25rem;
+}
+.md-typeset h3 {
+  border-left: 4px solid #1b7f3b;
+  padding-left: .6rem;
+}
+/* Mode sombre : vert plus clair pour rester lisible */
+[data-md-color-scheme="slate"] .md-typeset h2,
+[data-md-color-scheme="slate"] .md-typeset h3 {
+  color: #5fd68a;
+  border-color: #5fd68a;
+}
